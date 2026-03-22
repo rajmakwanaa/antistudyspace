@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "872483578158",
+    "project_id": "studyspace-4cd80",
+    "storage_bucket": "studyspace-4cd80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872483578158:android:3add3f941dda16740e1abf",
+        "android_client_info": {
+          "package_name": "com.studyspace.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "872483578158-0ip0eh6oud7300c7cq779gjfgpmknrv0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.studyspace.app",
+            "certificate_hash": "55db7059064aac0569ae3e9776198f466ad84d5f"
+          }
+        },
+        {
+          "client_id": "872483578158-gmphg9n7kckjhgginvgjrlhe74m77m1b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0j7LhIAu84TShA0owix8zHfyFeQimmrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "872483578158-gmphg9n7kckjhgginvgjrlhe74m77m1b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "872483578158-e77kmn8j9ret35gh11c2jiut27dblmp7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.studyspace.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

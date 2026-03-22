@@ -1,0 +1,17 @@
+{
+  "@@locale": "es",
+  "appTitle": "StudySpace",
+  "tabFocus": "Enfoque",
+  "tabProfile": "Perfil",
+  "tabSettings": "Ajustes",
+  "tabDashboard": "Tablero",
+  "tabAICoach": "Entrenador IA",
+  "startSessionBtn": "Iniciar Sesión",
+  "cancelSessionBtn": "Cancelar Sesión",
+  "focusTimerTitle": "Temporizador de Enfoque",
+  "dailyGoalProgress": "Meta Diaria",
+  "completedSessions": "Sesiones Completadas",
+  "totalFocusTime": "Tiempo de Enfoque",
+  "levelRank": "Rango",
+  "settingsLanguage": "Idioma"
+}

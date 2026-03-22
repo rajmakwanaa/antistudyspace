@@ -1,0 +1,17 @@
+{
+  "@@locale": "hi",
+  "appTitle": "StudySpace",
+  "tabFocus": "फोकस",
+  "tabProfile": "प्रोफ़ाइल",
+  "tabSettings": "सेटिंग्स",
+  "tabDashboard": "डैशबोर्ड",
+  "tabAICoach": "AI कोच",
+  "startSessionBtn": "सत्र शुरू करें",
+  "cancelSessionBtn": "सत्र रद्द करें",
+  "focusTimerTitle": "फोकस टाइमर",
+  "dailyGoalProgress": "दैनिक लक्ष्य",
+  "completedSessions": "पूरे किए गए सत्र",
+  "totalFocusTime": "कुल फोकस समय",
+  "levelRank": "रैंक",
+  "settingsLanguage": "भाषा"
+}

@@ -1,0 +1,17 @@
+{
+  "@@locale": "ko",
+  "appTitle": "StudySpace",
+  "tabFocus": "집중",
+  "tabProfile": "프로필",
+  "tabSettings": "설정",
+  "tabDashboard": "대시보드",
+  "tabAICoach": "AI 코치",
+  "startSessionBtn": "세션 시작",
+  "cancelSessionBtn": "세션 취소",
+  "focusTimerTitle": "집중 타이머",
+  "dailyGoalProgress": "일일 목표",
+  "completedSessions": "완료된 세션",
+  "totalFocusTime": "총 집중 시간",
+  "levelRank": "등급",
+  "settingsLanguage": "언어"
+}
